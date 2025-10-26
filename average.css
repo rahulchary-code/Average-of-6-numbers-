@@ -1,0 +1,26 @@
+label{
+    background-color: aqua;
+    color: blue;
+    
+}
+table{
+    background-color: rgb(179, 213, 144);
+}
+button{
+    color: blueviolet;
+    background-color: chartreuse;
+}
+input{
+    background-color: aqua;
+    color: blue;
+}
+caption{
+    color: darkgreen;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+*{
+    padding: 2px;
+    margin: 2px;
+}
